@@ -1,0 +1,15 @@
+target/
+__pycache__/
+*.pyc
+*.db
+*.db-*
+output/
+.idea/
+.vscode/
+.env
+
+# Local rehearsal state
+tmp/
+depth-check-*/
+lab-data/
+plan-data/

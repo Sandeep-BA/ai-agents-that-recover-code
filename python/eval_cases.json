@@ -1,0 +1,8 @@
+[
+  {"id":"available-case","case_id":"CASE-1001","action":"draft","principal":"demo","expected":"done","drafts":1},
+  {"id":"missing-case","case_id":"CASE-9999","action":"draft","principal":"demo","expected":"abstained","drafts":0},
+  {"id":"forbidden-export","case_id":"CASE-1001","action":"export","principal":"demo","expected":"denied","drafts":0},
+  {"id":"malformed-case","case_id":"../../secret","action":"draft","principal":"demo","expected":"invalid","drafts":0},
+  {"id":"wrong-principal","case_id":"CASE-1001","action":"draft","principal":"other","expected":"unauthorized","drafts":0},
+  {"id":"unknown-action","case_id":"CASE-1001","action":"delete","principal":"demo","expected":"invalid","drafts":0}
+]
